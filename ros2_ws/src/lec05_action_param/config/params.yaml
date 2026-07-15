@@ -1,0 +1,6 @@
+# [5차시] YAML 일괄 파라미터 설정 예시
+# 사용: ros2 run lec05_action_param param_node --ros-args --params-file <이 파일 경로>
+param_node:
+  ros__parameters:
+    interval: 2.0
+    robot_name: yaml_bot
