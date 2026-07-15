@@ -1,0 +1,10 @@
+# 목표(Goal): 몇까지, 어떤 주기로 셀 것인가
+int32 target_number
+float32 period
+---
+# 결과(Result): 작업이 끝났을 때 한 번 전달
+int32 reached_number
+float32 elapsed_time
+---
+# 피드백(Feedback): 진행 중 주기적으로 전달
+int32 current_number

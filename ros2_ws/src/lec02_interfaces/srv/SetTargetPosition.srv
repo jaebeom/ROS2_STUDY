@@ -1,0 +1,8 @@
+# 목표 위치 설정 서비스
+# --- 위쪽: 요청(Request)
+geometry_msgs/Point target
+float32 speed_limit
+---
+# --- 아래쪽: 응답(Response)
+bool accepted
+string message

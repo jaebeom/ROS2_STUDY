@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>lec02_interfaces</name>
+  <version>0.1.0</version>
+  <description>2차시: 커스텀 인터페이스(msg/srv/action) 정의 연습</description>
+  <maintainer email="l.jaebeom@gmail.com">jaebeom</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- 인터페이스 패키지 필수 등록 (코드 생성기) -->
+  <buildtool_depend>rosidl_default_generators</buildtool_depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <!-- 표준 메시지를 필드로 중첩해서 사용 -->
+  <depend>geometry_msgs</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
